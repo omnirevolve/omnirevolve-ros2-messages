@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <package format="3">
-  <name>omnirevolveros2_messages</name>
+  <name>omnirevolve_ros2_messages</name>
   <version>0.0.1</version>
   <description>Messages for the XY plotter</description>
 
