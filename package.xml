@@ -2,9 +2,9 @@
 <package format="3">
   <name>omnirevolve_ros2_messages</name>
   <version>0.0.1</version>
-  <description>Messages for the XY plotter</description>
+  <description>Messages for the OmniRevolve Plotter</description>
 
-  <maintainer email="you@example.com">you</maintainer>
+  <maintainer email="userofbgtu@gmail.com">IvanNekrasov</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
